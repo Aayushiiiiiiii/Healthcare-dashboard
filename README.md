@@ -77,5 +77,5 @@ Integrate real-time data sources
 Add doctor-wise performance tracking
 
 📷 Dashboard Preview
-
+https://github.com/Aayushiiiiiiii/Healthcare-dashboard/blob/main/snapshot%20of%20hospital%20dashboard%20.png
 
